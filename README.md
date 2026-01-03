@@ -21,7 +21,7 @@ Works smoothly on:
 - Desktop
 
 ## ▶️ Live Demo
-
+ https://purvakavad.github.io/Tic-Tac-Toe-Game/
 
 ## 📸 Screenshot
 ### Desktop View
