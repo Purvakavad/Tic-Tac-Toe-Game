@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #c9c3d3, #b7b1c7);
+    font-family: "Poppins", sans-serif;
+}
+
+.container {
+    max-width: 320px;
+    width: 90%;
+    background: #cfcad8;
+    padding: 30px 40px;
+    border-radius: 18px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    text-align: center;
+}
+.heading{
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 2rem;
+    letter-spacing: 2px;
+}
+.game {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+.box {
+    width: 90px;
+    height: 90px;
+    border-radius: 14px;
+    border: none;
+    background: #e6e4ee;
+    font-size: 2.3rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: inset 4px 4px 8px #bebad0,
+                inset -4px -4px 8px #ffffff;
+    transition: all 0.2s ease;
+}
+
+.box:hover {
+    transform: scale(1.05);
+}
+
+.box:disabled {
+    cursor: not-allowed;
+    color: #444;
+}
+#msg {
+    margin-top: 15px;
+    font-size: 22px;
+    color: #0b5ed7;
+    font-weight: 700;
+}
+.hide{
+    display: none;
+}
+.box.x {
+  color: #0b5ed7; /* X = Blue */
+}   
+.box.o {
+  color: #dc3545; /* O = Red */
+}
+button {
+    padding: 8px 18px;
+    margin: 10px 5px 0;
+    border-radius: 8px;
+    border: none;
+    background: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #eceaf4;
+}
+
+@media (max-width: 480px) {
+.container {
+    max-width: 100%;
+    width: 95%;
+    padding: 12px;
+}
+
+.box {
+    width: min(24vw, 90px);
+    height: min(24vw, 90px);
+    font-size: 1.6rem;
+}
+}
